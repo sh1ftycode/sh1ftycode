@@ -1,6 +1,6 @@
 # Hi, I'm Josiah, or Sh1ftyCode
 
-I'm a software dev, Linux user and Minecraft YouTuber. I've been building apps, automation and command-line tools for about 2 years, mostly in Python, and I run them on my own Linux servers with Docker.
+I'm a software dev, Linux user and Minecraft YouTuber. I've been building apps, automation and command-line tools for about 3 years, mostly in Python, and I run them on my own Linux servers with Docker.
 
 You can see more at **[shiftytech.dev](https://shiftytech.dev)**.
 
@@ -19,6 +19,6 @@ You can see more at **[shiftytech.dev](https://shiftytech.dev)**.
 ## Find me
 
 - Discord: `sh1ftyqb`
-- YouTube: [RealShiftyMC](https://www.youtube.com/@RealShiftyMC)
+- YouTube: [RealShiftyVids](https://youtube.com/@RealShiftyVids)
 - TikTok: [shiftynite](https://www.tiktok.com/@shiftynite) and [shiftymcu](https://www.tiktok.com/@shiftymcu)
 - Email: shiftydevelop@gmail.com
