@@ -1,35 +1,24 @@
-# Hi, I'm Josiah or Sh1ftyCode
+# Hi, I'm Josiah, or Sh1ftyCode
 
-I’m a **Python developer** with *2 years of experience** building automation scripts, applications, and command-line interface (CLI) tools. I also have hands-on experience with **Linux servers** and **Docker-based automation**.
+I'm a software dev, Linux user and Minecraft YouTuber. I've been building apps, automation and command-line tools for about 2 years, mostly in Python, and I run them on my own Linux servers with Docker.
 
----
+You can see more at **[shiftytech.dev](https://shiftytech.dev)**.
 
-## 🚀 Skills & Expertise
+## Projects
 
-- **Programming & Automation**
-  - Python scripting and automation
-  - Command-line interface (CLI) tools
-  - API integration and data handling
-  - File system automation
-- **Server & Deployment**
-  - Debian, Fedora, Arch server setup and management
-  - Docker container deployment and automation
-  - Basic backend service management
-- **Development Practices**
-  - Modular and maintainable code
-  - Debugging and problem-solving
-  - Efficient and scalable Python solutions
+- **[Ignite](https://ignite.shiftytech.dev)**: one app for running a TikTok LIVE from OBS. It puts TikTok, Twitch and YouTube chat in one feed and handles stream keys, song requests, overlays and text to speech. [Read the code](https://github.com/sh1ftycode/IgniteLive)
+- **[ShiftyBuilds](https://shiftybuilds.com)** (coming soon): a custom PC shop on the web and Discord.
+- **[IgniteLiveAPI](https://github.com/sh1ftycode/IgniteLiveAPI)**: my fork of [TikTokLive](https://github.com/isaackogan/TikTokLive), changed for Ignite. It probably won't be maintained, so use the original for new projects.
 
----
+## What I work with
 
-## 💻 Projects & Examples
+- **Code:** Python, FastAPI, React and Electron
+- **Servers:** Debian, Fedora and Arch, with Docker and Cloudflare Tunnels
+- **Data and APIs:** Postgres, SQLite, Stripe, Discord and Google sign-in
 
-  - [ShiftyTool](https://github.com/sh1ftycode/ShiftyTool): This tool is for streamers and generates a stream key for tiktok streamers with streamlabs API!
+## Find me
 
----
-
-## 📫 Contact Information
-
-- Discord: sh1ftyqb
+- Discord: `sh1ftyqb`
+- YouTube: [RealShiftyMC](https://www.youtube.com/@RealShiftyMC)
+- TikTok: [shiftynite](https://www.tiktok.com/@shiftynite) and [shiftymcu](https://www.tiktok.com/@shiftymcu)
 - Email: shiftydevelop@gmail.com
----
