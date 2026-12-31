@@ -6,7 +6,7 @@ You can see more at **[shiftytech.dev](https://shiftytech.dev)**.
 
 ## Projects
 
-- **[Ignite](https://ignite.shiftytech.dev)**: one app for running a TikTok LIVE from OBS. It puts TikTok, Twitch and YouTube chat in one feed and handles stream keys, song requests, overlays and text to speech. [Read the code](https://github.com/sh1ftycode/IgniteLive)
+- **[Ignite](https://ignite.shiftytech.dev)**: one app for running a TikTok LIVE from OBS. It puts TikTok, Twitch and YouTube chat in one feed and handles stream keys, song requests, overlays and text to speech.
 - **[ShiftyBuilds](https://shiftybuilds.com)** (coming soon): a custom PC shop on the web and Discord.
 - **[IgniteLiveAPI](https://github.com/sh1ftycode/IgniteLiveAPI)**: my fork of [TikTokLive](https://github.com/isaackogan/TikTokLive), changed for Ignite. It probably won't be maintained, so use the original for new projects.
 
